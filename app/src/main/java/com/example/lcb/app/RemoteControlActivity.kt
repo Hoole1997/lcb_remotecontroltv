@@ -8,6 +8,7 @@ import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import com.example.lcb.app.ad.AppAdController
 import com.example.lcb.app.databinding.ActivityRemoteControlBinding
 import com.example.lcb.app.databinding.ViewRemoteVerticalControlBinding
 import com.example.lcb.app.remote.data.AssetTvRemoteRepository
@@ -25,6 +26,7 @@ class RemoteControlActivity : AppCompatActivity() {
     private lateinit var profile: TvRemoteProfile
     private lateinit var transmitter: AndroidIrTransmitter
     private lateinit var hapticFeedback: RemoteHapticFeedback
+    private var entryInterstitialRequested = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -55,6 +57,26 @@ class RemoteControlActivity : AppCompatActivity() {
         bindHeader(savedTv)
         bindInfraredCapabilityTip()
         bindButtons()
+        AppAdController.showNative(this, binding.nativeAdContainer)
+
+        entryInterstitialRequested = savedInstanceState?.getBoolean(STATE_ENTRY_AD_REQUESTED) == true
+        showEntryInterstitialAfterNavigation()
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        outState.putBoolean(STATE_ENTRY_AD_REQUESTED, entryInterstitialRequested)
+        super.onSaveInstanceState(outState)
+    }
+
+    private fun showEntryInterstitialAfterNavigation() {
+        if (entryInterstitialRequested) return
+        entryInterstitialRequested = true
+
+        // Posting lets the remote screen complete its first layout before an eligible ad opens.
+        binding.root.post {
+            if (isFinishing || isDestroyed) return@post
+            AppAdController.showRemoteEntryInterstitial(this)
+        }
     }
 
     private fun bindHeader(savedTv: SavedTv) {
@@ -152,6 +174,7 @@ class RemoteControlActivity : AppCompatActivity() {
 
     companion object {
         private const val EXTRA_SAVED_TV_ID = "saved_tv_id"
+        private const val STATE_ENTRY_AD_REQUESTED = "entry_ad_requested"
 
         fun createIntent(context: Context, savedTvId: String): Intent {
             return Intent(context, RemoteControlActivity::class.java)

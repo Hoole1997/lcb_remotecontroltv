@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.lcb.app.ad.AppAdController
 import com.example.lcb.app.databinding.FragmentHomeBinding
 import com.example.lcb.app.remote.data.SharedPreferencesSavedTvRepository
 import com.example.lcb.app.remote.ui.adapter.SavedTvAdapter
@@ -18,6 +19,7 @@ class HomeFragment : Fragment() {
 
     private lateinit var savedTvRepository: SharedPreferencesSavedTvRepository
     private lateinit var savedTvAdapter: SavedTvAdapter
+    private var nativeAdRequested = false
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -59,7 +61,13 @@ class HomeFragment : Fragment() {
         val isEmpty = savedTvs.isEmpty()
         binding.emptyStateContainer.isVisible = isEmpty
         binding.dataStateContainer.isVisible = !isEmpty
+        binding.nativeAdContainer.isVisible = !isEmpty && binding.nativeAdContainer.childCount > 0
         savedTvAdapter.submitList(savedTvs)
+
+        if (!isEmpty && !nativeAdRequested) {
+            nativeAdRequested = true
+            AppAdController.showNative(this, binding.nativeAdContainer)
+        }
     }
 
     private fun openBrandList() {

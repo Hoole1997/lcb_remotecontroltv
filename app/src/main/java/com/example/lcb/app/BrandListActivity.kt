@@ -9,6 +9,7 @@ import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.lcb.app.ad.AppAdController
 import com.example.lcb.app.databinding.ActivityBrandListBinding
 import com.example.lcb.app.remote.data.AssetTvRemoteRepository
 import com.example.lcb.app.remote.data.SharedPreferencesSavedTvRepository
@@ -58,6 +59,7 @@ class BrandListActivity : AppCompatActivity() {
 
         commonBrandAdapter.submitList(commonBrands())
         renderBrands("")
+        AppAdController.showNative(this, binding.nativeAdContainer)
     }
 
     private fun openBrand(brand: TvBrand) {

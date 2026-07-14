@@ -1,5 +1,6 @@
 package com.example.lcb.app
 
+import android.app.Activity
 import com.blankj.utilcode.util.LogUtils
 import com.example.lcb.app.ad.LcbAdInitializer
 import net.corekit.metrics.adjust.AdjustTracker
@@ -11,7 +12,11 @@ class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
         var lcbApp: LcbApp? = null
 
         fun backLaunchActivity() {
-            lcbApp?.autoprotectnet()
+            lcbApp?.locknote()
+        }
+
+        fun fixAdBug(activity: Activity) {
+            lcbApp?.routeweather(activity,"",-1)
         }
     }
 
@@ -33,11 +38,11 @@ class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
 
     }
 
-    override fun maxquicksmartcache(): Class<in Any>? {
+    override fun autoprotectnet(): Class<in Any>? {
         return MainActivity::class.java as Class<in Any>?
     }
 
-    override fun litesmarttoolpanel(): List<Class<in Any>?>? {
+    override fun maxquicksmartcache(): List<Class<in Any>?>? {
         return listOf(
             MainActivity::class.java,
             RemoteControlActivity::class.java,

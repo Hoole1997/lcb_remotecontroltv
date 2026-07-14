@@ -10,6 +10,7 @@ import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.lcb.app.ad.AppAdController
 import com.example.lcb.app.databinding.ActivityModelListBinding
 import com.example.lcb.app.remote.data.AssetTvRemoteRepository
 import com.example.lcb.app.remote.data.SharedPreferencesSavedTvRepository
@@ -61,6 +62,7 @@ class ModelListActivity : AppCompatActivity() {
         }
 
         renderModels("")
+        AppAdController.showNative(this, binding.nativeAdContainer)
     }
 
     private fun bindBrandHeader() {

@@ -24,15 +24,19 @@
         tools:replace="android:name">
         <activity
             android:name=".RemoteControlActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".ModelListActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".BrandListActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
+            android:screenOrientation="portrait"
             android:exported="true">
 
         </activity>

@@ -11,6 +11,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import androidx.fragment.app.Fragment
+import com.example.lcb.app.ad.AppAdController
 import com.example.lcb.app.databinding.FragmentSettingsBinding
 import com.example.lcb.app.language.AppLanguage
 import com.example.lcb.app.language.LanguageBottomSheet
@@ -37,6 +38,9 @@ class SettingsFragment : Fragment() {
         binding.rowFeedback.setOnClickListener { sendFeedback() }
         binding.rowLanguage.setOnClickListener { showLanguageSheet() }
         binding.rowPrivacy.setOnClickListener { openPrivacyPolicy() }
+
+        // A single passive placement keeps settings interactions uninterrupted.
+        AppAdController.showNative(this, binding.nativeAdContainer)
     }
 
     private fun appVersionName(): String {
