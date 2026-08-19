@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">マイテレビ</string>
     <string name="home_empty_title">テレビがまだ追加されていません</string>
     <string name="home_empty_subtitle">テレビを追加すると、リビング、寝室、オフィスの機器をすばやく操作できます。</string>

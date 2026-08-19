@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">내 TV</string>
     <string name="home_empty_title">아직 추가된 TV가 없습니다</string>
     <string name="home_empty_subtitle">TV를 추가하면 거실, 침실 또는 회사 기기를 빠르게 제어할 수 있습니다.</string>

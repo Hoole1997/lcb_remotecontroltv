@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">Televizyonlarım</string>
     <string name="home_empty_title">Henüz TV eklenmedi</string>
     <string name="home_empty_subtitle">Oturma odası, yatak odası veya ofis cihazlarını hızlı kontrol etmek için bir TV ekleyin.</string>

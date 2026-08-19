@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">我的电视</string>
     <string name="home_empty_title">还没有添加电视</string>
     <string name="home_empty_subtitle">添加电视后即可快速控制客厅、卧室或公司设备</string>

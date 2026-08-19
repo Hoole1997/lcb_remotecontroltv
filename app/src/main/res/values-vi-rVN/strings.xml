@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">TV của tôi</string>
     <string name="home_empty_title">Chưa thêm TV nào</string>
     <string name="home_empty_subtitle">Thêm TV để nhanh chóng điều khiển thiết bị trong phòng khách, phòng ngủ hoặc văn phòng.</string>

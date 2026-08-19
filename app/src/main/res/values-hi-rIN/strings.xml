@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">मेरे टीवी</string>
     <string name="home_empty_title">अभी कोई टीवी नहीं जोड़ा गया</string>
     <string name="home_empty_subtitle">लिविंग रूम, बेडरूम या ऑफिस डिवाइस को जल्दी नियंत्रित करने के लिए टीवी जोड़ें।</string>

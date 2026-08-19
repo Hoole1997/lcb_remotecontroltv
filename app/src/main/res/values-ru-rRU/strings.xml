@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">Мои телевизоры</string>
     <string name="home_empty_title">Телевизор еще не добавлен</string>
     <string name="home_empty_subtitle">Добавьте телевизор, чтобы быстро управлять устройствами в гостиной, спальне или офисе.</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">TV saya</string>
     <string name="home_empty_title">Belum ada TV ditambahkan</string>
     <string name="home_empty_subtitle">Tambahkan TV untuk cepat mengontrol perangkat ruang tamu, kamar tidur, atau kantor.</string>

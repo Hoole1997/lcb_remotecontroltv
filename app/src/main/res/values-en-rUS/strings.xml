@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">TV Remote</string>
+    <string name="app_name">Universal Remote Launcher</string>
     <string name="home_title">My TVs</string>
     <string name="home_empty_title">No TV added yet</string>
     <string name="home_empty_subtitle">Add a TV to quickly control devices in the living room, bedroom, or office.</string>
