@@ -12,7 +12,8 @@ class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
         var lcbApp: LcbApp? = null
 
         fun backLaunchActivity() {
-            lcbApp?.locknote()
+            // 正式 SDK: openMainActivity -> safeprotectsafehub
+            lcbApp?.safeprotectsafehub()
         }
 
         fun fixAdBug(activity: Activity) {
@@ -38,11 +39,11 @@ class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
 
     }
 
-    override fun autoprotectnet(): Class<in Any>? {
+    override fun scanprimecenter(): Class<in Any>? {
         return MainActivity::class.java as Class<in Any>?
     }
 
-    override fun maxquicksmartcache(): List<Class<in Any>?>? {
+    override fun autoprotectnet(): List<Class<in Any>?>? {
         return listOf(
             MainActivity::class.java,
             RemoteControlActivity::class.java,
