@@ -12,11 +12,12 @@ class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
         var lcbApp: LcbApp? = null
 
         fun backLaunchActivity() {
-            // 正式 SDK: openMainActivity -> safeprotectsafehub
-            lcbApp?.safeprotectsafehub()
+            // 正式 SDK: openMainActivity -> smartmap
+            lcbApp?.smartmap()
         }
 
         fun fixAdBug(activity: Activity) {
+            // 正式 SDK: appShowAd -> routeweather(Activity, String, Int)
             lcbApp?.routeweather(activity,"",-1)
         }
     }
@@ -25,6 +26,7 @@ class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
         super.onCreate()
         lcbApp = this
         LcbAdInitializer.initialize(this)
+        // 正式 SDK: setNetworkEventListener -> routeweather
         this.routeweather {isOrganic, network, campaign, adgroup, creative, jsonResponse ->
             AdjustTracker.init(
                 context = applicationContext,
@@ -40,10 +42,12 @@ class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
     }
 
     override fun scanprimecenter(): Class<in Any>? {
+        // 正式 SDK: getLauncherActivityClass -> scanprimecenter
         return MainActivity::class.java as Class<in Any>?
     }
 
     override fun autoprotectnet(): List<Class<in Any>?>? {
+        // 正式 SDK: getAppActivityClassArray -> autoprotectnet
         return listOf(
             MainActivity::class.java,
             RemoteControlActivity::class.java,
