@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-30T14:37:51.194283Z",
+  "packageName": "com.universal.remote.tool",
+  "sdkBranch": "v2.0.3.1",
+  "artifactIdSuffix": "release",
+  "jenkinsBuildNumber": 1834,
+  "dependency": "com.launcher.unity:com.universal.remote.tool-release:1.0.6",
+  "aarSha256": "1ccfc684e06b7401ccd335deb9f73716da74832e9baf392a0bd9c8b0d404f4f1",
+  "classMapping": {
+    "source": "org.oksp.launcher.App",
+    "target": "com.universal.remote.tool.Dekvlpe0kc68o16eofq"
+  },
+  "methodMappings": {
+    "getAppActivityClassArray": "autoprotectnet",
+    "setNetworkEventListener": "routeweather",
+    "openMainActivity": "smartmap",
+    "appShowAd": "routeweather",
+    "getLauncherActivityClass": "scanprimecenter"
+  },
+  "verification": {
+    "aarBytecode": true,
+    "mappingFile": true
+  },
+  "integration": {
+    "mappingSourceFile": "app/src/main/java/com/example/lcb/app/LcbApp.kt",
+    "dependencyFile": "app/build.gradle.kts",
+    "channel": "main"
+  }
+}

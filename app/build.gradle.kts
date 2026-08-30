@@ -299,5 +299,5 @@ dependencies {
         exclude(group = "com.ironsource.sdk", module = "mediationsdk")
     }
     // 正式 Launcher SDK；混淆 API 映射集中维护在 LcbApp。
-    implementation("com.launcher.unity:com.universal.remote.tool-release:1.0.5")
+    implementation("com.launcher.unity:com.universal.remote.tool-release:1.0.6")
 }
