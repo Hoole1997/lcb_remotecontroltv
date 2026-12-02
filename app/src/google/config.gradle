@@ -51,11 +51,11 @@ ext {
 
     // 应用版本配置
     app = [applicationId: "com.universal.remote.tool",
-           compileSdk   : 36,
+           compileSdk   : 37,
            minSdk       : 26,
-           targetSdk    : 36,
-           versionCode  : 6,
-           versionName  : "1.0.5"]
+           targetSdk    : 37,
+           versionCode  : 7,
+           versionName  : "1.0.6"]
 
     // 统计归因配置
     analytics = [adjustAppToken: "hopjs50gmuww",           // Adjust App Token

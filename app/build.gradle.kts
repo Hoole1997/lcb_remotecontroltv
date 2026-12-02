@@ -117,6 +117,7 @@ val releaseDefaultProguardFile = if (releaseMinifyEnabled && releaseOptimizeEnab
 val fallbackApplicationId = appConfig.stringValue("applicationId", "com.example.lcb.app")
 val googleApplicationId = googleServicesPackageName("google") ?: fallbackApplicationId
 val localApplicationId = googleServicesPackageName("local") ?: fallbackApplicationId
+val launcherBuildProfile = rootProject.extra.get("launcherBuildProfile") as String
 
 android {
     namespace = "com.example.lcb.app"
@@ -249,6 +250,19 @@ android {
     }
 }
 
+androidComponents.beforeVariants { variant ->
+    val channel = variant.productFlavors.single { it.first == "channel" }.second
+    variant.enable = channel == launcherBuildProfile
+}
+
+// The guide plugin uses the Android plugin types from the root Gradle classpath.
+apply(plugin = "com.remax.launcher-guide")
+apply(from = rootProject.file("scripts/launcher-guide.gradle"))
+
+if (launcherBuildProfile == "google") {
+    apply(from = rootProject.file("scripts/google-novi-sdk.gradle"))
+}
+
 tasks.register("printGoogleReleaseVersionName") {
     group = "help"
     description = "Prints the versionName used for google release builds."
@@ -293,11 +307,13 @@ dependencies {
 //    implementation(project(":core"))
     implementation(project(":metrics"))
     implementation("com.github.toukaremax:core:1.0.15")
-    implementation("com.github.toukaremax:bill:1.0.51") {
+    implementation("com.github.toukaremax:bill:1.0.61") {
         // Launcher SDK provides com.unity3d.ads-mediation:mediation-sdk:9.2.0.
         // Exclude bill's older IronSource mediation SDK to avoid duplicate classes.
         exclude(group = "com.ironsource.sdk", module = "mediationsdk")
+        // Novi v5.3.0.3 ships ThinkUp's AGT stack, which duplicates the older SDM adapter and OMID classes.
+        exclude(group = "com.thinkup.sdk", module = "adapter-tpn-sdm")
+        exclude(group = "com.smartdigimkttech.sdk", module = "smartdigimkttech-sdk")
     }
-    // 正式 Launcher SDK；混淆 API 映射集中维护在 LcbApp。
-    implementation("com.launcher.unity:com.universal.remote.tool-release:1.0.6")
+    add("localImplementation", "com.launcher.android:com.leafmotivation.quizguessoncolor-remotecontroltv-local:1.0.0")
 }

@@ -1,37 +1,33 @@
 # Novi Launcher SDK 接入信息
 
-> 本文档由 `novi-sdk-tool` 自动生成。AI 修改代码时应优先读取同目录的 `novi-sdk.lock.json`。
+Google 和 Local 都使用 Novi 源码分支 `v5.3.0.3`，以及同一份 [Remax 引导资源](../app/launcher-guide)。
+两套 Novi SDK 使用各自的应用包名和混淆映射。
 
-## 构建信息
+| 渠道 | 包名 | Jenkins | 构建产物 |
+|---|---|---|---|
+| Google | `com.universal.remote.tool` | #3187 | `com.launcher.android:com.universal.remote.tool-remotecontroltv-google:1.0.0` |
+| Local | `com.leafmotivation.quizguessoncolor` | #3184 | `com.launcher.android:com.leafmotivation.quizguessoncolor-remotecontroltv-local:1.0.0` |
 
-- 包名：`com.universal.remote.tool`
-- SDK 分支：`v2.0.3.1`
-- SDK 标识：`release`
-- Jenkins Build：#1834
-- 正式依赖：`com.launcher.unity:com.universal.remote.tool-release:1.0.6`
-- AAR SHA-256：`1ccfc684e06b7401ccd335deb9f73716da74832e9baf392a0bd9c8b0d404f4f1`
-- 映射源码：`app/src/main/java/com/example/lcb/app/LcbApp.kt` (`main`)
+## Google 产物校验
 
-## 类映射
+- AAR SHA-256 为 `332508ed4cd8817bc206b33121f7ccf82fdbccc025c6ddd331fc659ccecf28e1`。
+- [Google Gradle 配置](../scripts/google-novi-sdk.gradle) 从本渠道的 `libs/` 引用 AAR，并根据同批 Gradle 模块元数据声明编译和运行依赖。
+- [Google 构建锁](../novi-sdk/novi-sdk.lock.json) 记录了 AAR 和 R8 映射的校验结果。
 
-| 原类 | 正式 SDK 类 |
+下面是工具用于校验发布产物的原始 Application 映射。引导实际调用的方法以该批次 `integration.zip` 中的接口契约为准。
+
+- `org.oksp.launcher.App` 映射为 `com.universal.remote.tool.eb80o.safebackuptoolsignal`。
+
+| 原始方法 | #3187 混淆方法 |
 |---|---|
-| `org.oksp.launcher.App` | `com.universal.remote.tool.Dekvlpe0kc68o16eofq` |
+| `getLauncherActivityClass` | `litesmarttoolpanel` |
+| `getAppActivityClassArray` | `autosecuretoolcenter` |
+| `openMainActivity` | `maxquicksmartcache` |
+| `setNetworkEventListener` | `routeweather` |
+| `appShowAd` | `routeweather` |
 
-## 核心方法映射
+## 自定义引导
 
-| SDK 方法 | 正式 SDK 方法 | AAR 字节码验证 |
-|---|---|---|
-| `appShowAd` | `routeweather` | 通过 |
-| `setNetworkEventListener` | `routeweather` | 通过 |
-| `openMainActivity` | `smartmap` | 通过 |
-| `getLauncherActivityClass` | `scanprimecenter` | 通过 |
-| `getAppActivityClassArray` | `autoprotectnet` | 通过 |
-
-## AI 修改约束
-
-1. 只修改配置指定渠道中的 Launcher Application。
-2. `appShowAd` 必须保留 `(Activity, String, Int)` 参数。
-3. `setNetworkEventListener` 与 `appShowAd` 可能映射为同名重载，不得合并调用。
-4. 修改后必须通过 Local 标识的正式源码编译验证。
-5. 编译验证后必须恢复 Google/Official 配置。
+- [LcbApp](../app/src/main/java/com/example/lcb/app/LcbApp.kt) 和 [NoviGuideHost](../app/src/main/java/com/example/lcb/app/launcherguide/NoviGuideHost.kt) 负责两渠道共用的应用启动和引导安装。
+- [Google 桥接](../app/src/google/java/com/example/lcb/app/launcherguide/NoviSdkBridge.kt) 和 [Local 桥接](../app/src/local/java/com/example/lcb/app/launcherguide/NoviSdkBridge.kt) 分别绑定自己的接口契约。更新任一 SDK 时需按该渠道的 AAR 和契约重新查验签名。
+- 本机验证使用 `:app:assembleLocalDebug` 和 `:app:compileLocalReleaseKotlin`。Google 接入通过产物、契约和依赖声明核验。

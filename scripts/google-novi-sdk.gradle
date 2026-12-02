@@ -1,0 +1,55 @@
+import groovy.json.JsonSlurper
+
+// A direct file dependency cannot bring along its published Maven dependencies.
+// Keep the metadata from the same build beside the AAR and mirror its two classpaths.
+def sdkDirectory = file('src/google/libs')
+def publication = new JsonSlurper().parse(new File(sdkDirectory, 'novi-launcher.module'))
+if (publication.component.group != 'com.launcher.android' ||
+        publication.component.module != 'com.universal.remote.tool-remotecontroltv-google') {
+    throw new GradleException('Unexpected Google Novi SDK publication')
+}
+
+def variantFor = { String usage ->
+    def matches = publication.variants.findAll { variant ->
+        variant.attributes['org.gradle.category'] == 'library' && variant.attributes['org.gradle.usage'] == usage
+    }
+    if (matches.size() != 1) {
+        throw new GradleException("Expected one Google Novi SDK variant for ${usage}")
+    }
+    matches.first()
+}
+def apiVariant = variantFor('java-api')
+def runtimeVariant = variantFor('java-runtime')
+def aar = apiVariant.files.find { it.name.endsWith('.aar') }
+def aarFile = new File(sdkDirectory, aar.name)
+if (!aarFile.isFile() || aarFile.length() != aar.size) {
+    throw new GradleException("Missing or incomplete Google Novi SDK file: ${aar.name}")
+}
+
+def apiDependencies = apiVariant.dependencies
+def runtimeDependencies = runtimeVariant.dependencies
+if (!runtimeDependencies.containsAll(apiDependencies)) {
+    throw new GradleException('Google Novi SDK API dependencies must be included in its runtime publication')
+}
+
+def addPublishedDependency = { String configuration, Map published ->
+    def notation = [group: published.group, name: published.module]
+    if (published.version?.requires) {
+        notation.version = published.version.requires
+    }
+    def dependency = dependencies.create(notation)
+    if (published.version?.strictly) {
+        dependency.version { strictly(published.version.strictly) }
+    }
+    published.excludes?.each { exclusion ->
+        dependency.exclude(group: exclusion.group, module: exclusion.module)
+    }
+    if (published.attributes?.get('org.gradle.category') == 'platform') {
+        dependency = dependencies.platform(dependency)
+    }
+    dependencies.add(configuration, dependency)
+}
+
+dependencies.add('googleImplementation', files(aarFile))
+apiDependencies.each { addPublishedDependency('googleImplementation', it) }
+(runtimeDependencies - apiDependencies).each { addPublishedDependency('googleRuntimeOnly', it) }

@@ -1,59 +1,41 @@
 package com.example.lcb.app
 
 import android.app.Activity
-import com.blankj.utilcode.util.LogUtils
+import android.app.Application
+import android.content.Intent
 import com.example.lcb.app.ad.LcbAdInitializer
-import net.corekit.metrics.adjust.AdjustTracker
+import com.example.lcb.app.launcherguide.NoviSdkBridge
+import com.remax.launcherguide.LauncherGuide
 
-class LcbApp : com.universal.remote.tool.Dekvlpe0kc68o16eofq() {
+/** Local 和 Google 共用同一套 Novi 启动及引导安装流程。 */
+class LcbApp : Application() {
+    override fun onCreate() {
+        super.onCreate()
+        NoviSdkBridge.initialize(this)
+
+        // 引导安装可能触发 Adjust 初始化，先注册应用的归因监听。
+        NoviSdkBridge.setNetworkEventListener { isOrganic, network, campaign, adGroup, creative, rawResponse ->
+            recordLauncherAttribution(isOrganic, network, campaign, adGroup, creative, rawResponse)
+        }
+        LauncherGuide.install(this, NoviSdkBridge)
+        LcbAdInitializer.initialize(this)
+    }
+
+    override fun startActivity(intent: Intent?) {
+        // Novi 会处理部分广告跳转。只有尚未处理的 Intent 才交给系统。
+        if (!NoviSdkBridge.handleStartActivity(intent)) {
+            super.startActivity(intent)
+        }
+    }
 
     companion object {
-
-        var lcbApp: LcbApp? = null
-
+        /** 业务首页返回到 Novi 桌面。 */
         fun backLaunchActivity() {
-            // 正式 SDK: openMainActivity -> smartmap
-            lcbApp?.smartmap()
+            NoviSdkBridge.openMainActivity()
         }
 
         fun fixAdBug(activity: Activity) {
-            // 正式 SDK: appShowAd -> routeweather(Activity, String, Int)
-            lcbApp?.routeweather(activity,"",-1)
+            NoviSdkBridge.appShowAd(activity, position = "", adType = -1)
         }
     }
-
-    override fun onCreate() {
-        super.onCreate()
-        lcbApp = this
-        LcbAdInitializer.initialize(this)
-        // 正式 SDK: setNetworkEventListener -> routeweather
-        this.routeweather {isOrganic, network, campaign, adgroup, creative, jsonResponse ->
-            AdjustTracker.init(
-                context = applicationContext,
-                network = network,
-                campaign = campaign,
-                adgroup = adgroup,
-                creative = creative,
-                jsonResponse = jsonResponse
-            )
-            LogUtils.i("onCreate: isOrganic = $isOrganic , network = $network , campaign = $campaign , adgroup = $adgroup , creative = $creative , jsonResponse = $jsonResponse")
-        }
-
-    }
-
-    override fun scanprimecenter(): Class<in Any>? {
-        // 正式 SDK: getLauncherActivityClass -> scanprimecenter
-        return MainActivity::class.java as Class<in Any>?
-    }
-
-    override fun autoprotectnet(): List<Class<in Any>?>? {
-        // 正式 SDK: getAppActivityClassArray -> autoprotectnet
-        return listOf(
-            MainActivity::class.java,
-            RemoteControlActivity::class.java,
-            ModelListActivity::class.java,
-            BrandListActivity::class.java
-        ) as List<Class<in Any>?>?
-    }
-
 }

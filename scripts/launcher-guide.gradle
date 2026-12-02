@@ -1,0 +1,5 @@
+launcherGuide {
+    // The v5.3.0.3 contract has the guide APIs. NoviGuideHost uses the supported manual bridge,
+    // with the physical ABI kept in each channel's NoviSdkBridge.
+    generateBridge.set(false)
+}

@@ -32,6 +32,9 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_PACKAGES_USER: ${{ secrets.GH_PACKAGES_USER || github.actor }}
       GH_PACKAGES_TOKEN: ${{ secrets.GH_PACKAGES_TOKEN || secrets.GITHUB_TOKEN }}
+      # Novi v5.3.0.3 has transitive dependencies published to the private AppPlat repository.
+      NOVI_APPPLAT_MAVEN_USER: ${{ secrets.NOVI_APPPLAT_MAVEN_USER }}
+      NOVI_APPPLAT_MAVEN_PASSWORD: ${{ secrets.NOVI_APPPLAT_MAVEN_PASSWORD }}
 
     steps:
       - name: Checkout main

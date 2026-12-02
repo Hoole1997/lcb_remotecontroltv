@@ -1,0 +1,1348 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.launcher.android",
+    "module": "com.universal.remote.tool-remotecontroltv-google",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "coreAndroidReleaseVariantCoreAndroidReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-collections-immutable",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "joda-time",
+          "module": "joda-time",
+          "version": {
+            "requires": "2.12.5"
+          }
+        },
+        {
+          "group": "com.github.tibbi",
+          "module": "RecyclerView-FastScroller",
+          "version": {
+            "requires": "5a95285b1f"
+          }
+        },
+        {
+          "group": "com.github.tibbi",
+          "module": "reprint",
+          "version": {
+            "requires": "2cb206415d"
+          }
+        },
+        {
+          "group": "com.github.naveensingh",
+          "module": "rtl-viewpager",
+          "version": {
+            "requires": "2.0.2"
+          }
+        },
+        {
+          "group": "com.github.aritraroy",
+          "module": "patternLockView",
+          "version": {
+            "requires": "a90b0d4bf0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "com.github.bumptech.glide",
+          "module": "glide",
+          "version": {
+            "requires": "4.16.0"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-ktx",
+          "version": {
+            "requires": "2.7.2"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.7.2"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-config",
+          "version": {
+            "strictly": "23.0.1.1-novi.6",
+            "requires": "23.0.1.1-novi.6"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "core-tpn",
+          "version": {
+            "requires": "6.6.45"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-gma-next-gen",
+          "version": {
+            "requires": "1.6.0.1.1"
+          }
+        },
+        {
+          "group": "com.google.android.libraries.ads.mobile.sdk",
+          "module": "ads-mobile-sdk",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-moloco",
+          "version": {
+            "requires": "4.10.1.1.0"
+          }
+        },
+        {
+          "group": "com.moloco.sdk",
+          "module": "moloco-sdk",
+          "version": {
+            "requires": "4.10.1"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-vungle",
+          "version": {
+            "requires": "7.7.9.1.1"
+          }
+        },
+        {
+          "group": "com.vungle",
+          "module": "vungle-ads",
+          "version": {
+            "requires": "7.7.9"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.1.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "18.0.1"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-unityads",
+          "version": {
+            "requires": "4.21.0.1.1"
+          }
+        },
+        {
+          "group": "com.unity3d.ads",
+          "module": "unity-ads",
+          "version": {
+            "requires": "4.21.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-ironsource",
+          "version": {
+            "requires": "9.6.0.1.1"
+          }
+        },
+        {
+          "group": "com.unity3d.ads-mediation",
+          "module": "mediation-sdk",
+          "version": {
+            "requires": "9.6.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-appset",
+          "version": {
+            "requires": "16.0.2"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-bigo",
+          "version": {
+            "requires": "6.1.0.1.1"
+          }
+        },
+        {
+          "group": "com.bigossp",
+          "module": "bigo-ads",
+          "version": {
+            "requires": "6.1.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-pangle",
+          "version": {
+            "requires": "8.1.0.3.1.0"
+          }
+        },
+        {
+          "group": "com.pangle.global",
+          "module": "pag-sdk-m",
+          "version": {
+            "requires": "8.3.6.4"
+          }
+        },
+        {
+          "group": "com.pangle.global",
+          "module": "moloco-adapter",
+          "version": {
+            "requires": "4.14.0.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "18.2.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-kwai",
+          "version": {
+            "requires": "1.2.26.1.1"
+          }
+        },
+        {
+          "group": "io.github.kwainetwork",
+          "module": "adApi",
+          "version": {
+            "requires": "1.2.26"
+          }
+        },
+        {
+          "group": "io.github.kwainetwork",
+          "module": "adImpl",
+          "version": {
+            "requires": "1.2.26"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk7",
+          "version": {
+            "requires": "1.4.10"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-facebook",
+          "version": {
+            "requires": "6.22.0.1.1"
+          }
+        },
+        {
+          "group": "com.facebook.android",
+          "module": "audience-network-sdk",
+          "version": {
+            "requires": "6.22.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-agt",
+          "version": {
+            "requires": "6.5.87.1.0"
+          }
+        },
+        {
+          "group": "com.aggregatortech.sdk",
+          "module": "agt-ovsdk",
+          "version": {
+            "requires": "6.5.87"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-mintegral",
+          "version": {
+            "requires": "17.2.21.1.2"
+          }
+        },
+        {
+          "group": "com.mbridge.msdk.oversea",
+          "module": "mbridge_android_sdk",
+          "version": {
+            "requires": "17.2.21"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-chartboost",
+          "version": {
+            "requires": "9.14.1.1.1"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-sdk",
+          "version": {
+            "requires": "9.14.1"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-mediation-sdk",
+          "version": {
+            "requires": "5.3.0"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-core-sdk",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-mediation-adapter-chartboost",
+          "version": {
+            "requires": "5.9.14.1.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-ui",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "com.jakewharton.retrofit",
+          "module": "retrofit2-kotlinx-serialization-converter",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-scalars",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-fyber",
+          "version": {
+            "requires": "8.5.0.1.1"
+          }
+        },
+        {
+          "group": "com.fyber",
+          "module": "marketplace-sdk",
+          "version": {
+            "requires": "8.5.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.9.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "tramini-plugin-tpn",
+          "version": {
+            "requires": "6.6.45"
+          }
+        },
+        {
+          "group": "com.pangle.global",
+          "module": "mintegral-adapter",
+          "version": {
+            "requires": "16.9.91.1"
+          }
+        },
+        {
+          "group": "com.google.ads.mediation",
+          "module": "facebook",
+          "version": {
+            "requires": "6.21.0.2"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-api"
+            }
+          ]
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
+          "url": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
+          "size": 14894252,
+          "sha512": "9ee25a2af2c072560409568f320507dcefd8c0a22a8f9bf3e05a6bd03c6310e386a5539d9dcfa9c407145311a891e6eb2043c31f40bc5b3487599acf8e46026f",
+          "sha256": "332508ed4cd8817bc206b33121f7ccf82fdbccc025c6ddd331fc659ccecf28e1",
+          "sha1": "28f4e33fbc328100a3d21207eb2d98e1a15c2f08",
+          "md5": "dd734f71f2722eb6adf7466234e64578"
+        }
+      ]
+    },
+    {
+      "name": "coreAndroidReleaseVariantCoreAndroidReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "org.nanohttpd",
+          "module": "nanohttpd",
+          "version": {
+            "requires": "2.3.1"
+          }
+        },
+        {
+          "group": "com.github.tonyofrancis.Fetch",
+          "module": "fetch2",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "com.github.anrwatchdog",
+          "module": "anrwatchdog",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "androidx.documentfile",
+          "module": "documentfile",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "androidx.swiperefreshlayout",
+          "module": "swiperefreshlayout",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.exifinterface",
+          "module": "exifinterface",
+          "version": {
+            "requires": "1.3.7"
+          }
+        },
+        {
+          "group": "androidx.biometric",
+          "module": "biometric-ktx",
+          "version": {
+            "requires": "1.2.0-alpha05"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-process",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-ktx",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-ktx",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-compose",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-extended",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.3.2"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-tooling-preview",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-viewbinding",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "com.github.bumptech.glide",
+          "module": "compose",
+          "version": {
+            "requires": "1.0.0-beta01"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-ktx",
+          "version": {
+            "requires": "2.7.2"
+          }
+        },
+        {
+          "group": "androidx.room",
+          "module": "room-runtime",
+          "version": {
+            "requires": "2.7.2"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-messaging",
+          "version": {
+            "requires": "25.0.1"
+          }
+        },
+        {
+          "group": "com.github.tonyofrancis.Fetch",
+          "module": "fetch2okhttp",
+          "version": {
+            "requires": "3.4.1"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "34.6.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-analytics"
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-crashlytics-ndk"
+        },
+        {
+          "group": "com.tencent",
+          "module": "mmkv",
+          "version": {
+            "requires": "1.3.14"
+          }
+        },
+        {
+          "group": "cn.thinkingdata.android",
+          "module": "ThinkingAnalyticsSDK",
+          "version": {
+            "requires": "3.3.1"
+          }
+        },
+        {
+          "group": "cn.thinkingdata.android",
+          "module": "TAThirdParty",
+          "version": {
+            "requires": "2.0.2"
+          }
+        },
+        {
+          "group": "com.adjust.sdk",
+          "module": "adjust-android",
+          "version": {
+            "requires": "5.4.6"
+          }
+        },
+        {
+          "group": "com.android.installreferrer",
+          "module": "installreferrer",
+          "version": {
+            "requires": "2.2"
+          }
+        },
+        {
+          "group": "androidx.palette",
+          "module": "palette",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.geyifeng.immersionbar",
+          "module": "immersionbar",
+          "version": {
+            "requires": "3.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.github.megatronking.stringfog",
+          "module": "xor",
+          "version": {
+            "requires": "5.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-collections-immutable",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "joda-time",
+          "module": "joda-time",
+          "version": {
+            "requires": "2.12.5"
+          }
+        },
+        {
+          "group": "com.github.tibbi",
+          "module": "RecyclerView-FastScroller",
+          "version": {
+            "requires": "5a95285b1f"
+          }
+        },
+        {
+          "group": "com.github.tibbi",
+          "module": "reprint",
+          "version": {
+            "requires": "2cb206415d"
+          }
+        },
+        {
+          "group": "com.github.naveensingh",
+          "module": "rtl-viewpager",
+          "version": {
+            "requires": "2.0.2"
+          }
+        },
+        {
+          "group": "com.github.aritraroy",
+          "module": "patternLockView",
+          "version": {
+            "requires": "a90b0d4bf0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.10.1"
+          }
+        },
+        {
+          "group": "com.github.bumptech.glide",
+          "module": "glide",
+          "version": {
+            "requires": "4.16.0"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-config",
+          "version": {
+            "strictly": "23.0.1.1-novi.6",
+            "requires": "23.0.1.1-novi.6"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "core-tpn",
+          "version": {
+            "requires": "6.6.45"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-gma-next-gen",
+          "version": {
+            "requires": "1.6.0.1.1"
+          }
+        },
+        {
+          "group": "com.google.android.libraries.ads.mobile.sdk",
+          "module": "ads-mobile-sdk",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-moloco",
+          "version": {
+            "requires": "4.10.1.1.0"
+          }
+        },
+        {
+          "group": "com.moloco.sdk",
+          "module": "moloco-sdk",
+          "version": {
+            "requires": "4.10.1"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-vungle",
+          "version": {
+            "requires": "7.7.9.1.1"
+          }
+        },
+        {
+          "group": "com.vungle",
+          "module": "vungle-ads",
+          "version": {
+            "requires": "7.7.9"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.1.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "18.0.1"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-unityads",
+          "version": {
+            "requires": "4.21.0.1.1"
+          }
+        },
+        {
+          "group": "com.unity3d.ads",
+          "module": "unity-ads",
+          "version": {
+            "requires": "4.21.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-ironsource",
+          "version": {
+            "requires": "9.6.0.1.1"
+          }
+        },
+        {
+          "group": "com.unity3d.ads-mediation",
+          "module": "mediation-sdk",
+          "version": {
+            "requires": "9.6.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-appset",
+          "version": {
+            "requires": "16.0.2"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-bigo",
+          "version": {
+            "requires": "6.1.0.1.1"
+          }
+        },
+        {
+          "group": "com.bigossp",
+          "module": "bigo-ads",
+          "version": {
+            "requires": "6.1.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-pangle",
+          "version": {
+            "requires": "8.1.0.3.1.0"
+          }
+        },
+        {
+          "group": "com.pangle.global",
+          "module": "pag-sdk-m",
+          "version": {
+            "requires": "8.3.6.4"
+          }
+        },
+        {
+          "group": "com.pangle.global",
+          "module": "moloco-adapter",
+          "version": {
+            "requires": "4.14.0.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "18.2.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-kwai",
+          "version": {
+            "requires": "1.2.26.1.1"
+          }
+        },
+        {
+          "group": "io.github.kwainetwork",
+          "module": "adApi",
+          "version": {
+            "requires": "1.2.26"
+          }
+        },
+        {
+          "group": "io.github.kwainetwork",
+          "module": "adImpl",
+          "version": {
+            "requires": "1.2.26"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-exoplayer",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk7",
+          "version": {
+            "requires": "1.4.10"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-facebook",
+          "version": {
+            "requires": "6.22.0.1.1"
+          }
+        },
+        {
+          "group": "com.facebook.android",
+          "module": "audience-network-sdk",
+          "version": {
+            "requires": "6.22.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-agt",
+          "version": {
+            "requires": "6.5.87.1.0"
+          }
+        },
+        {
+          "group": "com.aggregatortech.sdk",
+          "module": "agt-ovsdk",
+          "version": {
+            "requires": "6.5.87"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-mintegral",
+          "version": {
+            "requires": "17.2.21.1.2"
+          }
+        },
+        {
+          "group": "com.mbridge.msdk.oversea",
+          "module": "mbridge_android_sdk",
+          "version": {
+            "requires": "17.2.21"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-chartboost",
+          "version": {
+            "requires": "9.14.1.1.1"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-sdk",
+          "version": {
+            "requires": "9.14.1"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-mediation-sdk",
+          "version": {
+            "requires": "5.3.0"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-core-sdk",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "com.chartboost",
+          "module": "chartboost-mediation-adapter-chartboost",
+          "version": {
+            "requires": "5.9.14.1.0"
+          }
+        },
+        {
+          "group": "androidx.media3",
+          "module": "media3-ui",
+          "version": {
+            "requires": "1.4.1"
+          }
+        },
+        {
+          "group": "com.jakewharton.retrofit",
+          "module": "retrofit2-kotlinx-serialization-converter",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-scalars",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.5.1"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "adapter-tpn-fyber",
+          "version": {
+            "requires": "8.5.0.1.1"
+          }
+        },
+        {
+          "group": "com.fyber",
+          "module": "marketplace-sdk",
+          "version": {
+            "requires": "8.5.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.9.0"
+          }
+        },
+        {
+          "group": "com.thinkup.sdk",
+          "module": "tramini-plugin-tpn",
+          "version": {
+            "requires": "6.6.45"
+          }
+        },
+        {
+          "group": "com.pangle.global",
+          "module": "mintegral-adapter",
+          "version": {
+            "requires": "16.9.91.1"
+          }
+        },
+        {
+          "group": "com.google.ads.mediation",
+          "module": "facebook",
+          "version": {
+            "requires": "6.21.0.2"
+          },
+          "excludes": [
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads"
+            },
+            {
+              "group": "com.google.android.gms",
+              "module": "play-services-ads-api"
+            }
+          ]
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
+          "url": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
+          "size": 14894252,
+          "sha512": "9ee25a2af2c072560409568f320507dcefd8c0a22a8f9bf3e05a6bd03c6310e386a5539d9dcfa9c407145311a891e6eb2043c31f40bc5b3487599acf8e46026f",
+          "sha256": "332508ed4cd8817bc206b33121f7ccf82fdbccc025c6ddd331fc659ccecf28e1",
+          "sha1": "28f4e33fbc328100a3d21207eb2d98e1a15c2f08",
+          "md5": "dd734f71f2722eb6adf7466234e64578"
+        }
+      ]
+    }
+  ]
+}
