@@ -315,5 +315,5 @@ dependencies {
         exclude(group = "com.thinkup.sdk", module = "adapter-tpn-sdm")
         exclude(group = "com.smartdigimkttech.sdk", module = "smartdigimkttech-sdk")
     }
-    add("localImplementation", "com.launcher.android:com.leafmotivation.quizguessoncolor-remotecontroltv-local:1.0.0")
+    add("localImplementation", "com.launcher.android:com.leafmotivation.quizguessoncolor-remotecontroltv-local:1.0.1")
 }

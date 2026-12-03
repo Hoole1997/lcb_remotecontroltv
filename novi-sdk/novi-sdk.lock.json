@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:19:04.260895Z",
+  "generatedAt": "2026-12-03T06:50:49.306913Z",
   "packageName": "com.universal.remote.tool",
   "sdkBranch": "v5.3.0.3",
   "artifactIdSuffix": "remotecontroltv-google",
-  "jenkinsBuildNumber": 3187,
-  "dependency": "com.launcher.android:com.universal.remote.tool-remotecontroltv-google:1.0.0",
-  "aarSha256": "332508ed4cd8817bc206b33121f7ccf82fdbccc025c6ddd331fc659ccecf28e1",
+  "jenkinsBuildNumber": 3192,
+  "dependency": "com.launcher.android:com.universal.remote.tool-remotecontroltv-google:1.0.1",
+  "aarSha256": "3f2ac17255d4f89da6bfce1accf16616ea57f840a5ef60d1f78c325fa7b794d7",
   "classMapping": {
     "source": "org.oksp.launcher.App",
     "target": "com.universal.remote.tool.eb80o.safebackuptoolsignal"
   },
   "methodMappings": {
-    "getLauncherActivityClass": "litesmarttoolpanel",
     "getAppActivityClassArray": "autosecuretoolcenter",
     "openMainActivity": "maxquicksmartcache",
     "setNetworkEventListener": "routeweather",
-    "appShowAd": "routeweather"
+    "appShowAd": "routeweather",
+    "getLauncherActivityClass": "litesmarttoolpanel"
   },
   "verification": {
     "aarBytecode": true,

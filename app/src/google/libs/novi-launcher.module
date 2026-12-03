@@ -3,7 +3,7 @@
   "component": {
     "group": "com.launcher.android",
     "module": "com.universal.remote.tool-remotecontroltv-google",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -534,13 +534,13 @@
       ],
       "files": [
         {
-          "name": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
-          "url": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
-          "size": 14894252,
-          "sha512": "9ee25a2af2c072560409568f320507dcefd8c0a22a8f9bf3e05a6bd03c6310e386a5539d9dcfa9c407145311a891e6eb2043c31f40bc5b3487599acf8e46026f",
-          "sha256": "332508ed4cd8817bc206b33121f7ccf82fdbccc025c6ddd331fc659ccecf28e1",
-          "sha1": "28f4e33fbc328100a3d21207eb2d98e1a15c2f08",
-          "md5": "dd734f71f2722eb6adf7466234e64578"
+          "name": "com.universal.remote.tool-remotecontroltv-google-1.0.1.aar",
+          "url": "com.universal.remote.tool-remotecontroltv-google-1.0.1.aar",
+          "size": 14910712,
+          "sha512": "a21928e189c2d65f717fe178d3a8c22dcf0b79e2cb2e5f12ad64ee15fb9d000949f24187101e228d6dc0fcc54369ac5e0022c45e1710de15fb9afa1619ad4e46",
+          "sha256": "3f2ac17255d4f89da6bfce1accf16616ea57f840a5ef60d1f78c325fa7b794d7",
+          "sha1": "84651d4414906971113a91e5bd4125d5f1aab9dd",
+          "md5": "80191859331db3f5e1602b2c6e173000"
         }
       ]
     },
@@ -1334,13 +1334,13 @@
       ],
       "files": [
         {
-          "name": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
-          "url": "com.universal.remote.tool-remotecontroltv-google-1.0.0.aar",
-          "size": 14894252,
-          "sha512": "9ee25a2af2c072560409568f320507dcefd8c0a22a8f9bf3e05a6bd03c6310e386a5539d9dcfa9c407145311a891e6eb2043c31f40bc5b3487599acf8e46026f",
-          "sha256": "332508ed4cd8817bc206b33121f7ccf82fdbccc025c6ddd331fc659ccecf28e1",
-          "sha1": "28f4e33fbc328100a3d21207eb2d98e1a15c2f08",
-          "md5": "dd734f71f2722eb6adf7466234e64578"
+          "name": "com.universal.remote.tool-remotecontroltv-google-1.0.1.aar",
+          "url": "com.universal.remote.tool-remotecontroltv-google-1.0.1.aar",
+          "size": 14910712,
+          "sha512": "a21928e189c2d65f717fe178d3a8c22dcf0b79e2cb2e5f12ad64ee15fb9d000949f24187101e228d6dc0fcc54369ac5e0022c45e1710de15fb9afa1619ad4e46",
+          "sha256": "3f2ac17255d4f89da6bfce1accf16616ea57f840a5ef60d1f78c325fa7b794d7",
+          "sha1": "84651d4414906971113a91e5bd4125d5f1aab9dd",
+          "md5": "80191859331db3f5e1602b2c6e173000"
         }
       ]
     }

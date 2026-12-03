@@ -6,7 +6,7 @@ import android.content.Intent
 import com.universal.remote.tool.eb80o.scansmartbarcode as NoviLifecycle
 import com.universal.remote.tool.eb80o.neosafesafepanel as NoviBridge
 
-/** Google 渠道的 Novi ABI 绑定。符号和重载来自 Jenkins #3187 的 integration 契约。 */
+/** Google 渠道的 Novi ABI 绑定。符号和重载来自 Jenkins #3192 的 integration 契约。 */
 internal object NoviSdkBridge : NoviGuideHost() {
     override fun initialize(application: Application) {
         NoviLifecycle.routeweather(application)

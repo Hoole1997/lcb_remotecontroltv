@@ -6,7 +6,7 @@ import android.content.Intent
 import com.leafmotivation.quizguessoncolor.hbg5h.proprolitepower as NoviLifecycle
 import com.leafmotivation.quizguessoncolor.hbg5h.scanultraqr as NoviBridge
 
-/** Local 渠道的 Novi ABI 绑定。符号和重载来自 Jenkins #3184 的 integration 契约。 */
+/** Local 渠道的 Novi ABI 绑定。符号和重载来自 Jenkins #3193 的 integration 契约。 */
 internal object NoviSdkBridge : NoviGuideHost() {
     override fun initialize(application: Application) {
         NoviLifecycle.maxquicklitememory(application)
